@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Routine | Vansh-O-Meter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .gym-routine {
+            padding: 5rem 5%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .exercise {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            box-shadow: 10px 10px 0 var(--dark);
+        }
+
+        .exercise-icon {
+            font-size: 3rem;
+        }
+
+        .exercise-info h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .gym-header {
+            text-align: center;
+            padding-top: 5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="cursor-emoji">🤰</div>
+
+    <nav>
+        <div class="logo">Vansh-O-Meter</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="diet.html">The Diet</a></li>
+            <li><a href="gym.html" class="active">Gym Routine</a></li>
+            <li><a href="contact.html">Pizza Hotline</a></li>
+        </ul>
+    </nav>
+
+    <div class="gym-header">
+        <h1 class="wobble-text">BEAST MODE ACTIVATED</h1>
+        <p class="tagline">Work hard, nap harder.</p>
+    </div>
+
+    <section class="gym-routine">
+        <div class="exercise">
+            <div class="exercise-icon">💤</div>
+            <div class="exercise-info">
+                <h3>Heavy Sleeping</h3>
+                <p>3 sets of 8 hours. Focus on form and snoring volume.</p>
+            </div>
+        </div>
+        <div class="exercise">
+            <div class="exercise-icon">📺</div>
+            <div class="exercise-info">
+                <h3>Remote Curls</h3>
+                <p>Switching channels builds massive finger endurance.</p>
+            </div>
+        </div>
+        <div class="exercise">
+            <div class="exercise-icon">🍽️</div>
+            <div class="exercise-info">
+                <h3>Fork Deadlifts</h3>
+                <p>Lifting food from plate to mouth. Max reps until full.</p>
+            </div>
+        </div>
+        <div class="exercise">
+            <div class="exercise-icon">🚶</div>
+            <div class="exercise-info">
+                <h3>Fridge Sprints</h3>
+                <p>Short bursts of speed to catch the midnight snack.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

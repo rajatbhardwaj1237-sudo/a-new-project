@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Hotline | Vansh-O-Meter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .contact-card {
+            background: white;
+            padding: 3rem;
+            max-width: 600px;
+            margin: 5rem auto;
+            border-radius: 40px;
+            text-align: center;
+            box-shadow: 15px 15px 0 var(--dark);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 3px solid var(--dark);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-weight: 900;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 0 #27ae60;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="cursor-emoji">🤰</div>
+
+    <nav>
+        <div class="logo">Vansh-O-Meter</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="diet.html">The Diet</a></li>
+            <li><a href="gym.html">Gym Routine</a></li>
+            <li><a href="contact.html" class="active">Pizza Hotline</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-card">
+        <h2 style="font-family: 'Bungee Spice'; font-size: 2.5rem;">ORDER PIZZA FOR VANSH</h2>
+        <p style="margin-bottom: 2rem;">He's hungry. Don't let him fade away.</p>
+
+        <form>
+            <div class="form-group">
+                <label>Toppings Priority</label>
+                <input type="text" placeholder="Extra Cheese, Pepperoni, Everything...">
+            </div>
+            <div class="form-group">
+                <label>Delivery Speed</label>
+                <select style="width: 100%; padding: 1rem; border: 3px solid var(--dark); border-radius: 10px;">
+                    <option>Slightly late (He'll complain)</option>
+                    <option>Flash Speed (He'll tip with a smile)</option>
+                    <option>Teleportation (Recommended)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Apology Note (For being thin)</label>
+                <textarea rows="4" placeholder="I'm sorry I don't eat as much as you, king..."></textarea>
+            </div>
+            <button type="button" class="submit-btn" onclick="alert('Vansh is already waiting at the door!')">SEND PIZZA
+                🍕</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

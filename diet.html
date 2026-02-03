@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Secret Diet | Vansh-O-Meter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .diet-container {
+            padding: 5rem 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .food-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 10px 10px 0 var(--dark);
+            transition: all 0.3s;
+        }
+
+        .food-item:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .food-emoji {
+            font-size: 5rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .food-name {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--primary);
+        }
+
+        .food-desc {
+            font-size: 1rem;
+            color: #666;
+            margin-top: 0.5rem;
+        }
+
+        .diet-header {
+            text-align: center;
+            padding-top: 5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="cursor-emoji">🤰</div>
+
+    <nav>
+        <div class="logo">Vansh-O-Meter</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="diet.html" class="active">The Diet</a></li>
+            <li><a href="gym.html">Gym Routine</a></li>
+            <li><a href="contact.html">Pizza Hotline</a></li>
+        </ul>
+    </nav>
+
+    <div class="diet-header">
+        <h1 class="wobble-text">STRICT DIET PLAN</h1>
+        <p class="tagline">"If you drop it, it's 0 calories." - Vansh</p>
+    </div>
+
+    <section class="diet-container">
+        <div class="food-item">
+            <span class="food-emoji">🍔</span>
+            <span class="food-name">Breakfast Burger</span>
+            <p class="food-desc">Essential proteins for the morning grind.</p>
+        </div>
+        <div class="food-item">
+            <span class="food-emoji">🍕</span>
+            <span class="food-name">Power Lunch</span>
+            <p class="food-desc">One large pizza = One serving size.</p>
+        </div>
+        <div class="food-item">
+            <span class="food-emoji">🍩</span>
+            <span class="food-name">Snack Attack</span>
+            <p class="food-desc">Donuts are just circles of motivation.</p>
+        </div>
+        <div class="food-item">
+            <span class="food-emoji">🥤</span>
+            <span class="food-name">Hydration</span>
+            <p class="food-desc">Dietized Sugar Water (2 Liters).</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
